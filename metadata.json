@@ -1,0 +1,6 @@
+{
+  "name": "Sorel Coffee",
+  "description": "Point-of-sale register, barista preparation queue, menu stock manager, and daily sales ledger for a specialty cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
